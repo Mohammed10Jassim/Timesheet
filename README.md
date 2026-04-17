@@ -49,6 +49,12 @@ MySQL Database
 
 ---
 
+
+## 📌 Data Flow Diagram
+
+![Data Flow Diagram](TimesheetDfd.png)
+
+
 ## 📦 Modules
 
 ### 1. 👤 User & Role Management
